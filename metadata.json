@@ -1,0 +1,6 @@
+{
+  "name": "Latihan SAS Fisika Kelas X – SMAN 5 Batam",
+  "description": "Platform latihan evaluasi Sumatif Akhir Semester (SAS) Fisika Kelas X SMA Negeri 5 Batam dengan 40 soal HOTS sesuai kisi-kisi, stimulus ilmiah presisi, pembahasan sistematis KaTeX, dan narator suara Bimbingan Mr Jo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

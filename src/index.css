@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-tosca-50: #f0fdfa;
+  --color-tosca-100: #ccfbf1;
+  --color-tosca-200: #99f6e4;
+  --color-tosca-500: #14b8a6;
+  --color-tosca-600: #0d9488;
+  --color-tosca-700: #0f766e;
+  --color-tosca-800: #115e59;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+    overflow-x: hidden;
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+}
+
+.fluid-title {
+  font-size: clamp(1.375rem, 2.6vw, 2.125rem);
+  line-height: 1.2;
+}
+
+.fluid-subtitle {
+  font-size: clamp(0.9375rem, 1.3vw, 1.0625rem);
+  line-height: 1.55;
+}
+
+.fluid-question {
+  font-size: clamp(0.975rem, 1.25vw, 1.075rem);
+  line-height: 1.7;
+}
+
+/* KaTeX responsive containment so equations never cause page horizontal scroll */
+.katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding-top: 0.35rem;
+  padding-bottom: 0.35rem;
+  margin-top: 0.5rem;
+  margin-bottom: 0.5rem;
+  max-width: 100%;
+}
+
+.katex {
+  font-size: 1.02em;
+}
+
+/* Hide scrollbars cleanly for horizontal number strip while retaining scrollability */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
